@@ -1,4 +1,4 @@
-FROM python:3.11-slim
+FROM python:3.15-slim
 
 # Install ffmpeg, curl (for healthcheck), and required system dependencies
 RUN apt-get update && apt-get install -y \
